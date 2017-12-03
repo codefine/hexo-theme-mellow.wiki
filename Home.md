@@ -5,3 +5,5 @@
 如果已安装 3.0 以上 Hexo 版本，请按照以下顺序阅读完成主题安装和配置。
 
 1. [安装](https://github.com/codefine/hexo-theme-mellow/wiki/%E5%AE%89%E8%A3%85)
+
+2. [配置](https://github.com/codefine/hexo-theme-mellow/wiki/%E9%85%8D%E7%BD%AE)
