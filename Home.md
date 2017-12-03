@@ -4,6 +4,6 @@
 
 或参考本人原创的hexo系列教程：[玩转Hexo](http://blog.lujingtao.com/2017/11/07/hexo-new/)
 
-1. [安装](https://github.com/codefine/hexo-theme-mellow/wiki/%E5%AE%89%E8%A3%85)
+1. [安装](https://github.com/codefine/hexo-theme-mellow/wiki/1.-%E5%AE%89%E8%A3%85)
 
 2. [配置](https://github.com/codefine/hexo-theme-mellow/wiki/%E9%85%8D%E7%BD%AE)
