@@ -9,3 +9,5 @@
 2. [配置](https://github.com/codefine/hexo-theme-mellow/wiki/2.-%E9%85%8D%E7%BD%AE)
 
 3. [文章头 Front matter](https://github.com/codefine/hexo-theme-mellow/wiki/3.-%E6%96%87%E7%AB%A0%E5%A4%B4---Front-matter)
+
+4. [高级配置]()
