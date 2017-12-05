@@ -10,4 +10,4 @@
 
 3. [主题高级配置](https://github.com/codefine/hexo-theme-mellow/wiki/3.-%E4%B8%BB%E9%A2%98%E9%AB%98%E7%BA%A7%E9%85%8D%E7%BD%AE)
 
-4. [文章头常用设置](https://github.com/codefine/hexo-theme-mellow/wiki/4.-%E6%96%87%E7%AB%A0%E5%A4%B4%E5%B8%B8%E7%94%A8%E8%AE%BE%E7%BD%AE)
+4. [文件头常用设置](https://github.com/codefine/hexo-theme-mellow/wiki/4.-%E6%96%87%E7%AB%A0%E5%A4%B4%E5%B8%B8%E7%94%A8%E8%AE%BE%E7%BD%AE)
