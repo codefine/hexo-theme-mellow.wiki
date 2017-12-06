@@ -10,7 +10,7 @@
 
 3. [文章阅读量与评论系统](https://github.com/codefine/hexo-theme-mellow/wiki/3.-%E6%96%87%E7%AB%A0%E9%98%85%E8%AF%BB%E9%87%8F%E4%B8%8E%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F)
 
-4. [文件头常用设置](https://github.com/codefine/hexo-theme-mellow/wiki/4.-%E6%96%87%E7%AB%A0%E5%A4%B4%E5%B8%B8%E7%94%A8%E8%AE%BE%E7%BD%AE)
+4. [文件头常用设置](https://github.com/codefine/hexo-theme-mellow/wiki/4.-%E6%96%87%E4%BB%B6%E5%A4%B4%E5%B8%B8%E7%94%A8%E8%AE%BE%E7%BD%AE)
 
 5. [图片引用](https://github.com/codefine/hexo-theme-mellow/wiki/5.-%E5%9B%BE%E7%89%87%E5%BC%95%E7%94%A8)
 
