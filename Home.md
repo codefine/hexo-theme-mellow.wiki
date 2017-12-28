@@ -6,11 +6,11 @@
 
 1. [主题安装](https://github.com/codefine/hexo-theme-mellow/wiki/1.-%E4%B8%BB%E9%A2%98%E5%AE%89%E8%A3%85)
 
-2. [主题常规配置](https://github.com/codefine/hexo-theme-mellow/wiki/2.-%E4%B8%BB%E9%A2%98%E5%B8%B8%E8%A7%84%E9%85%8D%E7%BD%AE)
+2. [主题常规配置](https://github.com/codefine/hexo-theme-mellow/wiki/2.-%E4%B8%BB%E9%A2%98%E5%B8%B8%E8%A7%84%E9%85%8D%E7%BD%AE)`{ NEW }`
 
 3. [基于leancloud的文章阅读量与评论系统](https://github.com/codefine/hexo-theme-mellow/wiki/3.-%E6%96%87%E7%AB%A0%E9%98%85%E8%AF%BB%E9%87%8F%E4%B8%8E%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F)
 
-4. [基于leancloud的文章阅读量与评论系统](https://github.com/codefine/hexo-theme-mellow/wiki/3.-%E6%96%87%E7%AB%A0%E9%98%85%E8%AF%BB%E9%87%8F%E4%B8%8E%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F)
+4. [基于github的评论系统-gitment](https://github.com/codefine/hexo-theme-mellow/wiki/4.-%E5%9F%BA%E4%BA%8Egithub%E7%9A%84%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F-gitment)`{ NEW }`
 
 5. [文件头常用设置](https://github.com/codefine/hexo-theme-mellow/wiki/4.-%E6%96%87%E4%BB%B6%E5%A4%B4%E5%B8%B8%E7%94%A8%E8%AE%BE%E7%BD%AE)
 
@@ -20,4 +20,4 @@
 
 8. [自定义markdown语法](https://github.com/codefine/hexo-theme-mellow/wiki/7.-%E8%87%AA%E5%AE%9A%E4%B9%89markdown%E8%AF%AD%E6%B3%95)
 
-9. [主题高级配置](https://github.com/codefine/hexo-theme-mellow/wiki/8.-%E4%B8%BB%E9%A2%98%E9%AB%98%E7%BA%A7%E9%85%8D%E7%BD%AE) `【NEW】`
+9. [主题高级配置](https://github.com/codefine/hexo-theme-mellow/wiki/8.-%E4%B8%BB%E9%A2%98%E9%AB%98%E7%BA%A7%E9%85%8D%E7%BD%AE)
