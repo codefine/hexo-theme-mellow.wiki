@@ -16,7 +16,7 @@
 
 6. [图片引用](https://github.com/codefine/hexo-theme-mellow/wiki/6.-%E5%9B%BE%E7%89%87%E5%BC%95%E7%94%A8)
 
-7. [音乐引用](https://github.com/codefine/hexo-theme-mellow/wiki/7.-%E9%9F%B3%E4%B9%90%E5%BC%95%E7%94%A8
+7. [音乐引用](https://github.com/codefine/hexo-theme-mellow/wiki/7.-%E9%9F%B3%E4%B9%90%E5%BC%95%E7%94%A8)
 
 8. [自定义markdown语法](https://github.com/codefine/hexo-theme-mellow/wiki/8.-%E8%87%AA%E5%AE%9A%E4%B9%89markdown%E8%AF%AD%E6%B3%95)
 
