@@ -12,7 +12,7 @@
 
 4. [基于github的评论系统-gitment](https://github.com/codefine/hexo-theme-mellow/wiki/4.-%E5%9F%BA%E4%BA%8Egithub%E7%9A%84%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F-gitment)`{ NEW }`
 
-5. [文件头常用设置](https://github.com/codefine/hexo-theme-mellow/wiki/4.-%E6%96%87%E4%BB%B6%E5%A4%B4%E5%B8%B8%E7%94%A8%E8%AE%BE%E7%BD%AE)
+5. [文件头常用设置](https://github.com/codefine/hexo-theme-mellow/wiki/5.-%E6%96%87%E4%BB%B6%E5%A4%B4%E5%B8%B8%E7%94%A8%E8%AE%BE%E7%BD%AE)
 
 6. [图片引用](https://github.com/codefine/hexo-theme-mellow/wiki/5.-%E5%9B%BE%E7%89%87%E5%BC%95%E7%94%A8)
 
