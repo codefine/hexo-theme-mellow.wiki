@@ -16,7 +16,7 @@
 
 6. [文件头常用设置](https://github.com/codefine/hexo-theme-mellow/wiki/6.-%E6%96%87%E4%BB%B6%E5%A4%B4%E5%B8%B8%E7%94%A8%E8%AE%BE%E7%BD%AE)
 
-7. [图片引用](https://github.com/codefine/hexo-theme-mellow/wiki/6.-%E5%9B%BE%E7%89%87%E5%BC%95%E7%94%A8)
+7. [图片引用](https://github.com/codefine/hexo-theme-mellow/wiki/7.-%E5%9B%BE%E7%89%87%E5%BC%95%E7%94%A8)
 
 8. [音乐引用](https://github.com/codefine/hexo-theme-mellow/wiki/7.-%E9%9F%B3%E4%B9%90%E5%BC%95%E7%94%A8)
 
