@@ -20,6 +20,6 @@
 
 8. [音乐引用](https://github.com/codefine/hexo-theme-mellow/wiki/8.-%E9%9F%B3%E4%B9%90%E5%BC%95%E7%94%A8)
 
-9. [自定义markdown语法](https://github.com/codefine/hexo-theme-mellow/wiki/8.-%E8%87%AA%E5%AE%9A%E4%B9%89markdown%E8%AF%AD%E6%B3%95)
+9. [自定义markdown语法](https://github.com/codefine/hexo-theme-mellow/wiki/9.-%E8%87%AA%E5%AE%9A%E4%B9%89markdown%E8%AF%AD%E6%B3%95)
 
-10. [主题高级配置](https://github.com/codefine/hexo-theme-mellow/wiki/9.-%E4%B8%BB%E9%A2%98%E9%AB%98%E7%BA%A7%E9%85%8D%E7%BD%AE)
+10. [主题高级配置](https://github.com/codefine/hexo-theme-mellow/wiki/10.-%E4%B8%BB%E9%A2%98%E9%AB%98%E7%BA%A7%E9%85%8D%E7%BD%AE)
