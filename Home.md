@@ -4,9 +4,9 @@
 
 或参考本人原创的hexo系列教程：[玩转Hexo](http://blog.lujingtao.com/2017/11/07/hexo-new/)
 
-1. [主题安装](https://github.com/codefine/hexo-theme-mellow/wiki/1.-%E4%B8%BB%E9%A2%98%E5%AE%89%E8%A3%85)
+1. [主题安装](https://github.com/codefine/hexo-theme-mellow/wiki/1.-%E4%B8%BB%E9%A2%98%E5%AE%89%E8%A3%85)`{ NEW }`
 
-2. [主题常规配置](https://github.com/codefine/hexo-theme-mellow/wiki/2.-%E4%B8%BB%E9%A2%98%E5%B8%B8%E8%A7%84%E9%85%8D%E7%BD%AE)`{ NEW }`
+2. [主题常规配置](https://github.com/codefine/hexo-theme-mellow/wiki/2.-%E4%B8%BB%E9%A2%98%E5%B8%B8%E8%A7%84%E9%85%8D%E7%BD%AE)
 
 3. [基于leancloud的文章阅读量与评论系统](https://github.com/codefine/hexo-theme-mellow/wiki/3.-%E5%9F%BA%E4%BA%8Eleancloud%E7%9A%84%E6%96%87%E7%AB%A0%E9%98%85%E8%AF%BB%E9%87%8F%E4%B8%8E%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F-valine)
 
