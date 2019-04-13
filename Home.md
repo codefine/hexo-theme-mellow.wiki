@@ -23,3 +23,5 @@
 9. [自定义markdown语法](https://github.com/codefine/hexo-theme-mellow/wiki/9.-%E8%87%AA%E5%AE%9A%E4%B9%89markdown%E8%AF%AD%E6%B3%95)
 
 10. [主题高级配置](https://github.com/codefine/hexo-theme-mellow/wiki/10.-%E4%B8%BB%E9%A2%98%E9%AB%98%E7%BA%A7%E9%85%8D%E7%BD%AE)
+
+11. [hexo deploy时出现错误的终极解决方案](https://github.com/codefine/hexo-theme-mellow/wiki/11.-hexo-deploy%E6%97%B6%E5%87%BA%E7%8E%B0%E9%94%99%E8%AF%AF%E7%9A%84%E7%BB%88%E6%9E%81%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
